@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sample-mcp-server"
+version = "0.1.0"
+description = "Sample MCP server for ChatGPT Developer Mode testing"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastmcp>=0.4.0",  # or the version you prefer
+]
+
+[project.urls]
+Homepage = "https://github.com/cs224/sample-mcp-server"
+
+# Optional convenience CLI, so you can also do:
+#   uvx --from git+... sample-mcp-server
+[project.scripts]
+sample-mcp-server = "sample_mcp_server.__main__:main"
